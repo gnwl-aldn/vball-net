@@ -2,7 +2,6 @@
 記録した枠と接触フレームを使って、receive_pipeline.py をまとめて実行します。runs_roi/ に前回の fixes.json があれば、それも自動で使います。"""
 
 
-cat > run_manual.py <<'EOF'
 import csv, os, subprocess, sys
 CLIPS = os.path.expanduser("~/volleyball_project/clips")
 extra = sys.argv[1:]          # 例: --no_interactive
