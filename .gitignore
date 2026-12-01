@@ -1,11 +1,30 @@
-# Python-generated files
+# 仮想環境
+.venv/
+venv*/
+
+# Python キャッシュ
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-!/csv/.keep
-/csv/*.csv
-# Virtual environments
-.venv
+*.pyc
+
+# 推論・評価の出力
+src/runs/
+src/runs_roi/
+out/
+eval_out/
+
+# デバッグ出力
+src/debug_uo/
+src/debug_uo_mask/
+src/check_over/
+
+# 動画全般
+*.mp4
+*.avi
+*.mov
+
+# 学習済みモデル・外部モデル
+*.pt
+*.pth
+*.task
+*.h5
+*.ckpt
